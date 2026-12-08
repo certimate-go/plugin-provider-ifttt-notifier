@@ -1,0 +1,14 @@
+{
+  "plugin.ifttt.name": "IFTTT",
+  "plugin.ifttt.description": "触发 IFTTT Webhooks 事件。",
+  "plugin.ifttt.access.apiKey": "API 密钥",
+  "plugin.ifttt.access.event": "Webhook 事件名称",
+  "plugin.ifttt.notify.subjectField": "标题字段",
+  "plugin.ifttt.notify.subjectField.option.value1": "value1",
+  "plugin.ifttt.notify.subjectField.option.value2": "value2",
+  "plugin.ifttt.notify.subjectField.option.value3": "value3",
+  "plugin.ifttt.notify.messageField": "正文字段",
+  "plugin.ifttt.notify.messageField.option.value1": "value1",
+  "plugin.ifttt.notify.messageField.option.value2": "value2",
+  "plugin.ifttt.notify.messageField.option.value3": "value3"
+}

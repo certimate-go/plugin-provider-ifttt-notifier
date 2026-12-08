@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "ifttt",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.ifttt.access.apiKey",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "event",
+        "valueType": "text",
+        "labelKey": "plugin.ifttt.access.event",
+        "required": true
+      }
+    ]
+  }
+}
