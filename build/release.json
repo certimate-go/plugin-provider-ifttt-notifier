@@ -1,0 +1,66 @@
+{
+  "provider_type": "ifttt",
+  "repository": "certimate-go/plugin-provider-ifttt-notifier",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "source_commit": "d37ebdab639e8411942a3b5e5af164683941a698",
+  "build_run_id": "48041381034",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5830568,
+      "sha256": "03ecc3b3a053e8e77e501ea7d0ce49ce40c7785c901a7c82fa8497744bf272cc"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5472192,
+      "sha256": "695dab5aefde2a54481409b93edcd77df57846305813dbe69411ffe83c2c0085"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5804478,
+      "sha256": "d22240e1bd57d5706b270ec81bfd7a70137f5705d1ed08a416b4fd02bfb8ec19"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5504810,
+      "sha256": "d3a602d587cf397b6ae4519daa9f140b2e1e5f678f68baa75eeef10c0f8b0b5b"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5230592,
+      "sha256": "8165889b9985f89633a0889cd3c688d5dbff6351bd3c12058f3588408393c53a"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5589864,
+      "sha256": "0d4bcc17d0d997d23605329822ad1dda4d95f8cbacfded4a6a27638b457c6efa"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5935362,
+      "sha256": "7c44ab0844389f59c08c2524894ae521961070c14501280ce0a9d830473ddc2f"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5339663,
+      "sha256": "bf1bb1ef50b7b17a11d48423ded1e032331103c9869fe42a98560cdee9f4f0fa"
+    }
+  ]
+}
