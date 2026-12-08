@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "ifttt",
+  "binary": "ifttt.exe",
+  "capability": "notify",
+  "description": "Trigger an IFTTT Webhooks event.",
+  "display_name_key": "plugin.ifttt.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "ifttt",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}

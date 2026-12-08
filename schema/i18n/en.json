@@ -1,0 +1,14 @@
+{
+  "plugin.ifttt.name": "IFTTT",
+  "plugin.ifttt.description": "Trigger an IFTTT Webhooks event.",
+  "plugin.ifttt.access.apiKey": "API key",
+  "plugin.ifttt.access.event": "Webhook event name",
+  "plugin.ifttt.notify.subjectField": "Title field",
+  "plugin.ifttt.notify.subjectField.option.value1": "value1",
+  "plugin.ifttt.notify.subjectField.option.value2": "value2",
+  "plugin.ifttt.notify.subjectField.option.value3": "value3",
+  "plugin.ifttt.notify.messageField": "Message field",
+  "plugin.ifttt.notify.messageField.option.value1": "value1",
+  "plugin.ifttt.notify.messageField.option.value2": "value2",
+  "plugin.ifttt.notify.messageField.option.value3": "value3"
+}

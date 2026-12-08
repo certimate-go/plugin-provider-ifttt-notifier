@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "ifttt",
+  "category": "notify",
+  "schema": {
+    "columns": [
+      {
+        "name": "subjectField",
+        "valueType": "select",
+        "labelKey": "plugin.ifttt.notify.subjectField",
+        "default": "value1",
+        "options": [
+          {
+            "value": "value1",
+            "labelKey": "plugin.ifttt.notify.subjectField.option.value1"
+          },
+          {
+            "value": "value2",
+            "labelKey": "plugin.ifttt.notify.subjectField.option.value2"
+          },
+          {
+            "value": "value3",
+            "labelKey": "plugin.ifttt.notify.subjectField.option.value3"
+          }
+        ]
+      },
+      {
+        "name": "messageField",
+        "valueType": "select",
+        "labelKey": "plugin.ifttt.notify.messageField",
+        "default": "value2",
+        "options": [
+          {
+            "value": "value1",
+            "labelKey": "plugin.ifttt.notify.messageField.option.value1"
+          },
+          {
+            "value": "value2",
+            "labelKey": "plugin.ifttt.notify.messageField.option.value2"
+          },
+          {
+            "value": "value3",
+            "labelKey": "plugin.ifttt.notify.messageField.option.value3"
+          }
+        ]
+      }
+    ]
+  }
+}
